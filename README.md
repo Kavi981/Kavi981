@@ -13,7 +13,7 @@
 Hi! I'm **Kaviyarasu S**, a Computer Science student (2022–2026) with hands-on experience in **full-stack development (MERN stack)**.  
 I’m passionate about building **scalable web applications, RESTful APIs, and intelligent systems** that solve real-world problems.  
 
-- 🎓 **B.E. CSE @ K.S.Rangasamy College of Technology** (CGPA: 8.3/10)  
+- 🎓 **B.E. CSE @ K.S.Rangasamy College of Technology** (CGPA: 8.25/10)  
 - 🎓 **Senthil Matric Hr.Sec School, Dharmapuri** – 88.8% (2020–2022)  
 - 🛠️ Focused on clean, maintainable code and performance optimization  
 - 🚀 Continuously exploring emerging technologies & contributing to impactful projects  
