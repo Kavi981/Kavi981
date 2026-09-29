@@ -61,7 +61,7 @@ I’m passionate about building **scalable web applications, RESTful APIs, and i
 
 ## 🧠 Projects  
 
-### 🌐 [Nxt Round - Company-Specific Interview Preparation Platform](https://nxtround.tech/)  
+### 🌐 [Nxt Round - Company-Specific Interview Preparation Platform](https://nxtround-kaviyarasus-projects-7798adb2.vercel.app/)  
 > *React+Vite, TailwindCSS, Node.js, Express.js, MongoDB*  
 > A full-stack web platform to help freshers and job seekers prepare for company-specific interviews.  
 > - Collaborative contribution: users can post, search & discuss interview questions  
