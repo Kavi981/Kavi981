@@ -1,6 +1,6 @@
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-red?style=for-the-badge)](https://github.com/sponsors/Kavi981)
 
-# 👨‍💻 Kaviyarasu S | FULL Stack Developer & Problem Solver  
+# 👨‍💻 Kaviyarasu S | FULL Stack Developer
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F70000&width=435&lines=Hey+there!+I'm+Kaviyarasu.;MERN+Stack+Developer;I+love+solving+real-world+problems." alt="Typing SVG" />
